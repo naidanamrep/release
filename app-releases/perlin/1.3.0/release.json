@@ -1,0 +1,53 @@
+{
+  "app": "perlin",
+  "package": "id.perlin",
+  "version": "1.3.0",
+  "version_code": 13,
+  "notes": [
+    "Update otomatis di Windows dan Linux",
+    "Installer Windows menutup Perlin yang sedang terbuka",
+    "Installer diperiksa keasliannya sebelum dipasang",
+    "Unduhan tanpa akun GitHub",
+    "Setup Windows baru yang lebih kecil dan bertanda tangan",
+    "Saklar Update otomatis"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/perlin/1.3.0",
+  "files": {
+    "windows": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/perlin/1.3.0/Perlin-1.3.0-windows.exe",
+      "sha256": "09b6237afaf57067dc0ac984f59f2a7f2240dd8c00d205c9161d99b8036925d9",
+      "size": 47560720,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/1.3.0/Perlin-1.3.0-windows.exe"
+      ],
+      "sig": "rE3NYBhGKWQ++kXryXtFnEuIe+f9BTBVQfQCCq9UfiVQUIpUxJdQ9QVZVXp2RyMdJEEQRdfZaTKIl4cdEL7uAw=="
+    },
+    "linux-deb": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/perlin/1.3.0/Perlin-1.3.0-linux-amd64.deb",
+      "sha256": "d4b64a154f04fce1f1b6682e8c06917dd74841b8376ecd9b97615eabf1dd9fa4",
+      "size": 51187232,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/1.3.0/Perlin-1.3.0-linux-amd64.deb"
+      ],
+      "sig": "i4ceNN+fHP33YhbVxWUj8oUg5W9igQbYOE6G0OFmB8dNOggdOENJ4JP+/itg6njeG+2uzFjwxlyJDs1iVmWtDw=="
+    },
+    "linux-rpm": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/perlin/1.3.0/Perlin-1.3.0-linux-x86_64.rpm",
+      "sha256": "2d1c664e0f4bf071e8b1a5937d055103249be00e464ee94e2efc0d1f720dd7a0",
+      "size": 50416061,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/1.3.0/Perlin-1.3.0-linux-x86_64.rpm"
+      ],
+      "sig": "uTnSay3RBtltFOAwlpxw21m8tThbK2fumosFhDPIdK7Vkv40fnBsLfe9gX3x1EK5t035Axjz9ivfvDxXkyE1BQ=="
+    },
+    "android": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/perlin/1.3.0/Perlin-1.3.0.apk",
+      "sha256": "06dc00d1e32960c371a21b1b5d3ee0b8fcbd482e7a66e0387693c01fcb7b4b6f",
+      "size": 5614780,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/1.3.0/Perlin-1.3.0.apk"
+      ]
+    }
+  },
+  "published_at": "2026-12-19T14:47:30.581Z"
+}

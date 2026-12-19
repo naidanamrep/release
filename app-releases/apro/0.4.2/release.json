@@ -1,0 +1,76 @@
+{
+  "app": "apro",
+  "version": "0.4.2",
+  "version_code": 402,
+  "notes": [
+    "Update berikutnya lebih mudah, di semua perangkat",
+    "Logo baru",
+    "Layar kunci lebih ringkas"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/apro/0.4.2",
+  "files": {
+    "ios": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/apro-releases/0.4.2/Apro-0.4.2-ios-unsigned.ipa",
+      "size": 714597,
+      "build": "7",
+      "min_os": "16.0",
+      "sha256": "6d706fe7d8738f11e4aa53f4d51182233aa9ea7eab4c3646e630a0c57da06d9b",
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-ios-unsigned.ipa"
+      ],
+      "privacy": {
+        "NSFaceIDUsageDescription": "Apro memakai Face ID untuk membuka vault Anda tanpa mengetik PIN."
+      }
+    },
+    "android": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/apro-releases/0.4.2/Apro-0.4.2.apk",
+      "size": 1531240,
+      "sha256": "e1c422e5d8749f50da01831c5e2c707a826878b3994fe0be3bea358ac4a773ba",
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2.apk"
+      ]
+    },
+    "windows": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-windows-setup.exe",
+      "size": 102941791,
+      "sha256": "d80a826c0e3fd797b2b248da6fd9d2826dfcd2705bf7e2dfc9604cd7f050add9"
+    },
+    "extension": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/apro-releases/0.4.2/Apro-0.4.2-chrome-extension.zip",
+      "size": 304994,
+      "sha256": "5453bf5cf08bb97f08ef9d6574e1d9fb2b012c8e86fd4a33673dff9cbc1811aa",
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-chrome-extension.zip"
+      ]
+    },
+    "linux-deb": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-linux-amd64.deb",
+      "size": 100248384,
+      "sha256": "1fa12759cc283dac8c8a793497dc7a4005df35e08e7d4ded762f1a1d7982daf1"
+    },
+    "macos-x64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-macos-x64.dmg",
+      "size": 100753571,
+      "sha256": "e508ebb72c37a1bc436395fcb979cc738db025d54381705037e4d7e785f4c2a1"
+    },
+    "desktop-app": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/apro-releases/0.4.2/Apro-0.4.2-desktop-app.tar.gz",
+      "size": 187373,
+      "sha256": "dd32bfd5d541fcd7cde84903a03c7d943122ef8f5d1718231f1c8c9201f6cc92",
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-desktop-app.tar.gz"
+      ]
+    },
+    "macos-arm64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-macos-arm64.dmg",
+      "size": 88974386,
+      "sha256": "1bb3a664d00920dfab0bf6b367258a40f0ead9c73fc8b8fd6e57fe30feb5998a"
+    },
+    "linux-appimage": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.4.2/Apro-0.4.2-linux-x86_64.AppImage",
+      "size": 99095953,
+      "sha256": "763ab2e42a7bf702adcc5a9ee0f63d9f853c0bfcec22d55994c64afc98a68bfe"
+    }
+  },
+  "published_at": "2026-12-18T00:52:36.443+00:00"
+}

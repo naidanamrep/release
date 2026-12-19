@@ -1,0 +1,22 @@
+{
+  "app": "camera",
+  "package": "id.camconfig.iqoo12",
+  "version": "1.2.0",
+  "version_code": 3,
+  "notes": [
+    "Pemberitahuan update",
+    "Logo baru"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/camera/1.2.0",
+  "files": {
+    "android": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/camera/1.2.0/MGC-Config-iQOO12-1.2.0.apk",
+      "sha256": "c2eb87ec9db944268b30797bbfd345de5f81db3c86930514d39005aff855708b",
+      "size": 95550,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/camera/1.2.0/MGC-Config-iQOO12-1.2.0.apk"
+      ]
+    }
+  },
+  "published_at": "2026-12-19T14:47:42.101Z"
+}

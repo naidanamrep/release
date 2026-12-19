@@ -1,0 +1,62 @@
+{
+  "app": "vpn-connect",
+  "package": "id.vpnconnect.ikev1",
+  "version": "1.7.0",
+  "version_code": 12,
+  "notes": [
+    "Update otomatis yang sungguhan di PC",
+    "Installer Windows menutup VPN Connect yang sedang terbuka",
+    "Linux memasang lewat pengelola paketnya sendiri",
+    "Unduhan dari dua tempat",
+    "macOS dikirim sebagai ZIP berisi aplikasinya"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/vpn-connect/1.7.0",
+  "files": {
+    "windows": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/vpn-connect/1.7.0/VPN-Connect-1.7.0-windows-x64-setup.exe",
+      "sha256": "0f211cb3b7e4795b851a04e53e9e1b33b6b21a5cef67c3165d8c6cd76369284b",
+      "size": 37409768,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/1.7.0/VPN-Connect-1.7.0-windows-x64-setup.exe"
+      ],
+      "sig": "CZLNY+WMKrO/oKmniClefMdi6cVW7a5MyljnQItTreWYVU7BYLGYzul8BPtCzVHLKbOH4B21Dcvqx+HWpxzkAg=="
+    },
+    "macos-arm64": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/vpn-connect/1.7.0/VPN-Connect-1.7.0-macos-arm64.zip",
+      "sha256": "1a6ca7c0a8a8cb31a774be0c9e597622e54a01b5d63a2459046b4ee12c166f8e",
+      "size": 39137732,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/1.7.0/VPN-Connect-1.7.0-macos-arm64.zip"
+      ],
+      "sig": "f0p/yUmqDorSWX3nDspV9g3YKaYDw4xS3GH3TPoi0mhL37PkYpCUgAIOgFNO2TySxMMFmsRaHi1eZa6vIcrcCg=="
+    },
+    "macos-x64": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/vpn-connect/1.7.0/VPN-Connect-1.7.0-macos-x64.zip",
+      "sha256": "5b435477a570c1dee35f8a0b343373e4da97a47c324031eab2c9a5a7053bb9a3",
+      "size": 40247417,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/1.7.0/VPN-Connect-1.7.0-macos-x64.zip"
+      ],
+      "sig": "o2aSn4Moum2gb4lQ6vBmJ6396/IhlaWmL9vJgGNwFS/XxwfpxaH+GXMqAgJsLpsP4m6O1Cq7zKXsETNKG4bpAg=="
+    },
+    "linux-deb": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/vpn-connect/1.7.0/vpn-connect_1.7.0_amd64.deb",
+      "sha256": "8dfe85d93494f137e3aa45a08e30ea7826888cc4fbbf4085f9cfcc651c012934",
+      "size": 39888160,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/1.7.0/vpn-connect_1.7.0_amd64.deb"
+      ],
+      "sig": "aj89vthutbIkIobKgdE+5mr4J83dcsvPQ3sN+4ZGw3tJ+luDkoANncr2RTbFT8A42BmFgtufqC6wf1K+0MJ+AQ=="
+    },
+    "linux-rpm": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/vpn-connect/1.7.0/vpn-connect-1.7.0-1.x86_64.rpm",
+      "sha256": "d33b3056f110d6520cf98cf5c4ef3ee0ff6bd95dd7dfda9bc6139d07204a93ac",
+      "size": 39829881,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/1.7.0/vpn-connect-1.7.0-1.x86_64.rpm"
+      ],
+      "sig": "pvUHjVSi9hUM5CC+/t3eBdhs7LHnuOY5JbTicHZivpRi8KwAxVkCY89nvu3mtAeAW9wh3MydMwZ346dRPXlGDw=="
+    }
+  },
+  "published_at": "2026-12-19T14:45:14.839Z"
+}

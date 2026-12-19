@@ -1,0 +1,22 @@
+{
+  "app": "dvpn",
+  "package": "id.dvpn",
+  "version": "1.2.0",
+  "version_code": 3,
+  "notes": [
+    "Pemberitahuan update",
+    "Logo baru"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/dvpn/1.2.0",
+  "files": {
+    "android": {
+      "url": "https://dughpmxzbugsgsgpooiq.supabase.co/storage/v1/object/public/app-releases/dvpn/1.2.0/DVPN-1.2.0.apk",
+      "sha256": "35a83815ec7ecc191d6270fc485baf2e8b35e94d17174a3780513f9ab6175042",
+      "size": 5355072,
+      "mirrors": [
+        "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/dvpn/1.2.0/DVPN-1.2.0.apk"
+      ]
+    }
+  },
+  "published_at": "2026-12-19T14:47:37.417Z"
+}
