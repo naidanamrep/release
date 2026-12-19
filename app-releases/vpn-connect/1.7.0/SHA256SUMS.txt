@@ -1,0 +1,5 @@
+0f211cb3b7e4795b851a04e53e9e1b33b6b21a5cef67c3165d8c6cd76369284b  VPN-Connect-1.7.0-windows-x64-setup.exe
+1a6ca7c0a8a8cb31a774be0c9e597622e54a01b5d63a2459046b4ee12c166f8e  VPN-Connect-1.7.0-macos-arm64.zip
+5b435477a570c1dee35f8a0b343373e4da97a47c324031eab2c9a5a7053bb9a3  VPN-Connect-1.7.0-macos-x64.zip
+8dfe85d93494f137e3aa45a08e30ea7826888cc4fbbf4085f9cfcc651c012934  vpn-connect_1.7.0_amd64.deb
+d33b3056f110d6520cf98cf5c4ef3ee0ff6bd95dd7dfda9bc6139d07204a93ac  vpn-connect-1.7.0-1.x86_64.rpm

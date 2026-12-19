@@ -1,0 +1,5 @@
+macos-arm64 VPN-Connect-1.7.0-macos-arm64.zip f0p/yUmqDorSWX3nDspV9g3YKaYDw4xS3GH3TPoi0mhL37PkYpCUgAIOgFNO2TySxMMFmsRaHi1eZa6vIcrcCg==
+macos-x64 VPN-Connect-1.7.0-macos-x64.zip o2aSn4Moum2gb4lQ6vBmJ6396/IhlaWmL9vJgGNwFS/XxwfpxaH+GXMqAgJsLpsP4m6O1Cq7zKXsETNKG4bpAg==
+windows VPN-Connect-1.7.0-windows-x64-setup.exe CZLNY+WMKrO/oKmniClefMdi6cVW7a5MyljnQItTreWYVU7BYLGYzul8BPtCzVHLKbOH4B21Dcvqx+HWpxzkAg==
+linux-rpm vpn-connect-1.7.0-1.x86_64.rpm pvUHjVSi9hUM5CC+/t3eBdhs7LHnuOY5JbTicHZivpRi8KwAxVkCY89nvu3mtAeAW9wh3MydMwZ346dRPXlGDw==
+linux-deb vpn-connect_1.7.0_amd64.deb aj89vthutbIkIobKgdE+5mr4J83dcsvPQ3sN+4ZGw3tJ+luDkoANncr2RTbFT8A42BmFgtufqC6wf1K+0MJ+AQ==
