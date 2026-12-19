@@ -1,0 +1,9 @@
+5453bf5cf08bb97f08ef9d6574e1d9fb2b012c8e86fd4a33673dff9cbc1811aa  Apro-0.4.2-chrome-extension.zip
+dd32bfd5d541fcd7cde84903a03c7d943122ef8f5d1718231f1c8c9201f6cc92  Apro-0.4.2-desktop-app.tar.gz
+6d706fe7d8738f11e4aa53f4d51182233aa9ea7eab4c3646e630a0c57da06d9b  Apro-0.4.2-ios-unsigned.ipa
+1fa12759cc283dac8c8a793497dc7a4005df35e08e7d4ded762f1a1d7982daf1  Apro-0.4.2-linux-amd64.deb
+763ab2e42a7bf702adcc5a9ee0f63d9f853c0bfcec22d55994c64afc98a68bfe  Apro-0.4.2-linux-x86_64.AppImage
+1bb3a664d00920dfab0bf6b367258a40f0ead9c73fc8b8fd6e57fe30feb5998a  Apro-0.4.2-macos-arm64.dmg
+e508ebb72c37a1bc436395fcb979cc738db025d54381705037e4d7e785f4c2a1  Apro-0.4.2-macos-x64.dmg
+d80a826c0e3fd797b2b248da6fd9d2826dfcd2705bf7e2dfc9604cd7f050add9  Apro-0.4.2-windows-setup.exe
+e1c422e5d8749f50da01831c5e2c707a826878b3994fe0be3bea358ac4a773ba  Apro-0.4.2.apk
