@@ -1,0 +1,19 @@
+{
+  "app": "camera",
+  "package": "id.camconfig.iqoo12",
+  "version": "0.1.1",
+  "version_code": 5,
+  "notes": [
+    "Mulai versi berikutnya, update dipasang sendiri semenit setelah aplikasi ditutup (Android 12 ke atas)",
+    "Update diunduh lewat Wi-Fi"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/camera/0.1.1",
+  "files": {
+    "android": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/camera/0.1.1/MGC-Config-iQOO12-0.1.1.apk",
+      "sha256": "d8d863dce162ebab8a3a74853f869ba8fe079f01e787679af0f52e492d6e8962",
+      "size": 101758
+    }
+  },
+  "published_at": "2026-12-21T02:45:53.000Z"
+}

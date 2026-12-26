@@ -1,0 +1,5 @@
+linux-deb Perlin-0.3.0-linux-amd64.deb EoNglwTq7YBD2sZCgrCBE09IXJYe7oiBo4OX9lWaq0mvoJMY4eiITQOu/8eTBaVYjPH16xnZr5HPc9iXO3ALBg==
+linux-rpm Perlin-0.3.0-linux-x86_64.rpm A6sy+JaSopcldpmaKFLTleTmL33MtuQUd3ZieFB7qAdvSdJn24LmbGUvNj8p71AHRb3OsdVtmbMOUjbyv1YECg==
+macos-arm64 Perlin-0.3.0-macos-arm64.zip JoH/76WJcUQaBRSTFKJc9zCF5fFD/v5AJ/bL/XbyKx+rxP/yw+OSeZfqnhhnX4FMAWz3AaT/QOAudsk2ygyGCQ==
+macos-x64 Perlin-0.3.0-macos-x64.zip 8OurN8HWd6g/nSNhCmMZroaKnL6FOmEzZkGH7qOLQnW/pLwepkOumn77jE3Bs6rpmMg7IfZv2H3ItmU5i/bEDg==
+windows Perlin-0.3.0-windows.exe CFley0/5hBVApzWuNK43QkR0gurZnD59z3nEG6i8HRa1ZFsQZObRdAUMy9mio2/kle4xnhLr8sUABlDb90OXBg==

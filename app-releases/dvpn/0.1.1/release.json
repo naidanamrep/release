@@ -1,0 +1,19 @@
+{
+  "app": "dvpn",
+  "package": "id.dvpn",
+  "version": "0.1.1",
+  "version_code": 5,
+  "notes": [
+    "Mulai versi berikutnya, update dipasang sendiri saat DVPN tidak dipakai (Android 12 ke atas)",
+    "Update diunduh lewat Wi-Fi dan tidak dipasang selama VPN tersambung"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/dvpn/0.1.1",
+  "files": {
+    "android": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/dvpn/0.1.1/DVPN-0.1.1.apk",
+      "sha256": "3521ff4b6880f0c47a0513cf870d4afdf19467fd9bddd9d0ba89d3d1b872462c",
+      "size": 5360584
+    }
+  },
+  "published_at": "2026-12-21T02:45:53.000Z"
+}

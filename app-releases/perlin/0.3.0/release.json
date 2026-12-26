@@ -1,0 +1,52 @@
+{
+  "app": "perlin",
+  "package": "id.perlin",
+  "version": "0.3.0",
+  "version_code": 18,
+  "notes": [
+    "Terminal komputer ini, tanpa SSH (desktop)",
+    "Browser di dalam Perlin (desktop)",
+    "AI dapat menggunakan keduanya jika Anda izinkan",
+    "Bahasa yang lebih baku dan konsisten",
+    "Permintaan izin dari aplikasi AI yang telah ditutup langsung hilang"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/perlin/0.3.0",
+  "files": {
+    "linux-deb": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/0.3.0/Perlin-0.3.0-linux-amd64.deb",
+      "sha256": "eba28e02dd6c1d8d360e8eda6534e0ca78154f77b4bc28f045b62e2c6e4c9205",
+      "size": 58086992,
+      "sig": "EoNglwTq7YBD2sZCgrCBE09IXJYe7oiBo4OX9lWaq0mvoJMY4eiITQOu/8eTBaVYjPH16xnZr5HPc9iXO3ALBg=="
+    },
+    "linux-rpm": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/0.3.0/Perlin-0.3.0-linux-x86_64.rpm",
+      "sha256": "5f6aaf71612b46bbbde287b029957c4b3dd98819459fa6d9418ea656806af23b",
+      "size": 70146611,
+      "sig": "A6sy+JaSopcldpmaKFLTleTmL33MtuQUd3ZieFB7qAdvSdJn24LmbGUvNj8p71AHRb3OsdVtmbMOUjbyv1YECg=="
+    },
+    "macos-arm64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/0.3.0/Perlin-0.3.0-macos-arm64.zip",
+      "sha256": "9dc3c99e6f7791abe536ff8fd3c3b5257dc791aaf063ab42b587cb8b1303f786",
+      "size": 71282832,
+      "sig": "JoH/76WJcUQaBRSTFKJc9zCF5fFD/v5AJ/bL/XbyKx+rxP/yw+OSeZfqnhhnX4FMAWz3AaT/QOAudsk2ygyGCQ=="
+    },
+    "macos-x64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/0.3.0/Perlin-0.3.0-macos-x64.zip",
+      "sha256": "d485430e7d7be2ea0bdb508eeb2bf7e8ecd546b0d0f81370ce403788c5965969",
+      "size": 72802789,
+      "sig": "8OurN8HWd6g/nSNhCmMZroaKnL6FOmEzZkGH7qOLQnW/pLwepkOumn77jE3Bs6rpmMg7IfZv2H3ItmU5i/bEDg=="
+    },
+    "windows": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/0.3.0/Perlin-0.3.0-windows.exe",
+      "sha256": "c33531ff86093a5025368e17e085ef9a25eb89bab5383d85493b641e9fe4a1ac",
+      "size": 54755080,
+      "sig": "CFley0/5hBVApzWuNK43QkR0gurZnD59z3nEG6i8HRa1ZFsQZObRdAUMy9mio2/kle4xnhLr8sUABlDb90OXBg=="
+    },
+    "android": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/perlin/0.3.0/Perlin-0.3.0.apk",
+      "sha256": "08f3c443f5d2f3a0b5cab8127322a0be2743fc850d93ed0d070abdd36a519a44",
+      "size": 5729468
+    }
+  },
+  "published_at": "2026-12-24T16:53:56.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "app": "vcall",
+  "package": "id.vcall",
+  "version": "0.1.0",
+  "version_code": 10100,
+  "notes": [
+    "Rilis pertama VCall untuk Android dan iPhone",
+    "Panggilan video dan suara lewat browser bawaan aplikasi",
+    "Aplikasi tetap tersambung saat layar mati, jadi panggilan masuk tetap berdering"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/vcall/0.1.0",
+  "files": {
+    "android": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vcall/0.1.0/VCall-0.1.0.apk",
+      "sha256": "abf1a3ce9968e25b288524d020b09b93e7b517fde7ff152831e6e8445b616148",
+      "size": 52622
+    },
+    "ios": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vcall/0.1.0/VCall-0.1.0-ios-unsigned.ipa",
+      "sha256": "3dce58ec8e231add75db93bd6dd08a791c07e0af729480da501c31bc74e8e136",
+      "size": 409597
+    }
+  },
+  "published_at": "2026-12-20T03:59:43.000Z"
+}

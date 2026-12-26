@@ -1,0 +1,49 @@
+{
+  "app": "vpn-connect",
+  "package": "id.vpnconnect.ikev1",
+  "version": "0.1.1",
+  "version_code": 14,
+  "notes": [
+    "Update dipasang sendiri di Android 12 ke atas, saat VPN tidak tersambung",
+    "Di PC, versi dibandingkan dengan nomor build"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/vpn-connect/0.1.1",
+  "files": {
+    "windows": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/0.1.1/VPN-Connect-0.1.1-windows-x64-setup.exe",
+      "sha256": "c880733f48e94efade5a1b401b7145575a1a86e649535015c6e284da56d4daaa",
+      "size": 37411624,
+      "sig": "r0XHRm3qDmsYKsSzdzolaTJsm6cQFLFXX49dxZZejPHvxeHIvu1kO2/lhKBPdoqsj7RDGUFUz4x4wuxZ2CSsCQ=="
+    },
+    "macos-arm64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/0.1.1/VPN-Connect-0.1.1-macos-arm64.zip",
+      "sha256": "a39ddba479db448cd8ce2114dc7710d37af0eeb34e82c81cf93b921c05680145",
+      "size": 39138345,
+      "sig": "drstMbQ9gPNHuGPbY3lA/yJEhn8EgAlsUWm8v2EkmOCLzYihpaXHvYpvNWRqp6/JGhu4hBVotZnIuJYox4VYBw=="
+    },
+    "macos-x64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/0.1.1/VPN-Connect-0.1.1-macos-x64.zip",
+      "sha256": "dd0b60afaedc05b36e55c65e9ca65fafd4765570a9674ed18935a78051886718",
+      "size": 40248030,
+      "sig": "neGoeZheYvDRkJ2r8Ro5FMGr7W5RD25mA3chMddiSGT/MV5RLnIQVsSeei7dMUaQluKsDSznH4hJL1ml2N0tAA=="
+    },
+    "linux-deb": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/0.1.1/vpn-connect_0.1.1_amd64.deb",
+      "sha256": "a2e9f40ff10acde2f4a95e539f81dc2b62b7e33a2890fc2d0433b3c23bb31d8b",
+      "size": 39891020,
+      "sig": "XFrL1RCW+izuLn2mV7P7gmI1Dn1Wzpl2ZJajHG3K205oSGseRLSJ56jYd0mM6QowE9m8cDXQKa6YTssdcqHeBg=="
+    },
+    "linux-rpm": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/0.1.1/vpn-connect-0.1.1-1.x86_64.rpm",
+      "sha256": "40d6b21967ed5d7896ab75742eaf1bfb306a7d24515b8519b4e65b526fee2cdd",
+      "size": 39824133,
+      "sig": "QeOyoMhEwgx+8Q3DJ2s6d7Jw3w1qN1k1TXc1vgXlM/O83ko9GRceKixkSh+244e971mXLksv4gosl9MwY6kKCw=="
+    },
+    "android": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/vpn-connect/0.1.1/VPN-Connect-0.1.1.apk",
+      "sha256": "c5f0f99790165e72ac34c69716fc5833d25b3c0430b5a8b61a81e120547310ef",
+      "size": 795201
+    }
+  },
+  "published_at": "2026-12-21T03:47:42.000Z"
+}

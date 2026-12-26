@@ -1,0 +1,22 @@
+{
+  "app": "lonceng",
+  "package": "id.lonceng",
+  "version": "0.1.0",
+  "version_code": 1,
+  "notes": [
+    "Riwayat semua notifikasi",
+    "Detail tiap notifikasi",
+    "Pencarian dan filter",
+    "Aplikasi, statistik, bintang, catatan, pengingat, aturan, widget, kunci",
+    "Tanpa izin internet"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/lonceng/0.1.0",
+  "files": {
+    "android": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/lonceng/0.1.0/Lonceng-0.1.0.apk",
+      "sha256": "049b2c77a665bf644413995a062f294531f7783cbb73e9b309552d0ac486bab1",
+      "size": 2242498
+    }
+  },
+  "published_at": "2026-12-26T09:09:10.000Z"
+}

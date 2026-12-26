@@ -1,0 +1,57 @@
+{
+  "app": "apro",
+  "package": "id.apro",
+  "version": "0.1.2",
+  "version_code": 10102,
+  "notes": [
+    "Chrome: PIN bisa dibuat langsung setelah master password",
+    "Chrome: versi baru menggantikan yang lama, tidak jadi dua lagi",
+    "Chrome, sekali ini saja: hapus Apro lama di halaman ekstensi, lalu masuk lagi",
+    "Pembaruan punya alamat cadangan",
+    "iPhone tetap 0.4.2 untuk sementara"
+  ],
+  "page": "https://github.com/naidanamrep/release/tree/main/app-releases/apro/0.1.2",
+  "files": {
+    "windows": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2-windows-setup.exe",
+      "sha256": "0106299b398bb39b53d070094af1fb95c89e03be61849aff3a628b71208c72b5",
+      "size": 102776720
+    },
+    "macos-arm64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2-macos-arm64.dmg",
+      "sha256": "1a2ee7bf41abf1d9c262063e6dfde706fc6ff8b4149e5ae5efb67fb763baf55c",
+      "size": 90597130
+    },
+    "macos-x64": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2-macos-x64.dmg",
+      "sha256": "85d841a86c4829256d55fa4ee7b7053d00cd8551b2e8267bd7f5ace1ac244f29",
+      "size": 101002418
+    },
+    "extension": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2-chrome-extension.zip",
+      "sha256": "a77f943ca4c43043869df42e9adbfd6aa26ed7bbce89570f65221e7c9055c2fd",
+      "size": 312293
+    },
+    "desktop-app": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2-desktop-app.tar.gz",
+      "sha256": "b566ea1bdbfbaf316094fba16351c987ab548677f0e5356c2dc509c42065af85",
+      "size": 189437
+    },
+    "linux-deb": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2-linux-amd64.deb",
+      "sha256": "d04d72ab116ca7c1b8c151c2c77a6e668cf5b7d308947ff0b78d1d2eb2c2685b",
+      "size": 99484640
+    },
+    "linux-appimage": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2-linux-x86_64.AppImage",
+      "sha256": "b04f7f248e3fb8654de3f1e172e64ec2cb3a14f0d6800eea3818c9e69a582946",
+      "size": 99095927
+    },
+    "android": {
+      "url": "https://raw.githubusercontent.com/naidanamrep/release/main/app-releases/apro/0.1.2/Apro-0.1.2.apk",
+      "sha256": "d7061e865e8d01fb5f8cd66205df7eacfd3df6096bd38b46e2eede62a40e710c",
+      "size": 1533204
+    }
+  },
+  "published_at": "2026-12-22T04:27:02.000Z"
+}
